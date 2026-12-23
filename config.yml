@@ -1,0 +1,22 @@
+# Players in these LuckPerms groups can manage ShoreSMP staff permissions.
+# Chairman inherits Vice Chair in the hierarchy, so both are covered.
+manager-groups:
+  - chairman
+  - vicechair
+
+# Groups shown by /shorestaff list. These names must exist in LuckPerms.
+staff-ranks:
+  - chairman
+  - vicechair
+  - chiefminister
+  - administrator
+  - manager
+  - hoster
+  - overseer
+  - regulator
+  - tester
+community-ranks:
+  - youtube
+  - booster
+
+permissions-per-page: 10

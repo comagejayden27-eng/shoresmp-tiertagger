@@ -1,0 +1,15 @@
+name: ShoreSMP
+version: 1.0.2
+main: com.shoresmp.staff.ShoreSMP
+api-version: '26.4.1'
+author: ShoreSMP
+description: Central staff rank and permission management for ShoreSMP.
+softdepend: [LuckPerms]
+commands:
+  shorestaff:
+    description: Manage ShoreSMP staff rank permissions.
+    usage: /shorestaff help
+permissions:
+  shoresmp.staff.manage:
+    description: Allows access to ShoreSMP staff management commands.
+    default: false

@@ -1,0 +1,93 @@
+# ShoreSMP rank reference/configuration.
+# These values mirror the supplied ShoreRanks ranks.properties screenshot.
+# This file does not overwrite ShoreRanks data or automatically grant OP.
+# Colour accepts #RRGGBB or #RRGGBB>#RRGGBB for a gradient.
+ranks:
+  chairman:
+    display-name: "Chairman"
+    colour: "#2D5CF6"
+    level: 100
+    op: true
+    prefix: "Chairman"
+    suffix: "(chairman)"
+    inherit-permissions: true
+  vicechair:
+    display-name: "Vice Chair"
+    colour: "#4B8995"
+    level: 99
+    op: true
+    prefix: "Vice Chair"
+    suffix: "(vicechair)"
+    inherit-permissions: true
+  chiefminister:
+    display-name: "Chief Minister"
+    colour: "#C53686"
+    level: 90
+    op: true
+    prefix: "Chief Minister"
+    suffix: "(chiefminister)"
+    inherit-permissions: true
+  administrator:
+    display-name: "Administrator"
+    colour: "#E52432"
+    level: 80
+    op: true
+    prefix: "Administrator"
+    suffix: "(administrator)"
+    inherit-permissions: true
+  manager:
+    display-name: "Manager"
+    colour: "#B90046"
+    level: 70
+    op: true
+    prefix: "Manager"
+    suffix: "(manager)"
+    inherit-permissions: true
+  hoster:
+    display-name: "Hoster"
+    colour: "#FFB84D"
+    level: 65
+    op: false
+    prefix: "Hoster"
+    suffix: "(hoster)"
+    inherit-permissions: false
+  overseer:
+    display-name: "Overseer"
+    colour: "#FEA587"
+    level: 60
+    op: false
+    prefix: "Overseer"
+    suffix: "(overseer)"
+    inherit-permissions: true
+  regulator:
+    display-name: "Regulator"
+    colour: "#31FFD1"
+    level: 50
+    op: false
+    prefix: "Regulator"
+    suffix: "(regulator)"
+    inherit-permissions: true
+  tester:
+    display-name: "Tester"
+    colour: "#7C5DFF"
+    level: 40
+    op: false
+    prefix: "Tester"
+    suffix: "(tester)"
+    inherit-permissions: true
+  youtube:
+    display-name: "YouTube"
+    colour: "#FF0000>#2B2B2B"
+    level: 20
+    op: false
+    prefix: "YouTube"
+    suffix: "(youtube)"
+    inherit-permissions: false
+  booster:
+    display-name: "Booster"
+    colour: "#E74688"
+    level: 10
+    op: false
+    prefix: "Booster"
+    suffix: "(booster)"
+    inherit-permissions: false
