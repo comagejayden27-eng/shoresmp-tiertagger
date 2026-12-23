@@ -7,7 +7,7 @@
     <repository><id>luckperms</id><url>https://repo.lucko.me/</url></repository>
   </repositories>
   <dependencies>
-    <dependency><groupId>io.papermc.paper</groupId><artifactId>paper-api</artifactId><version>26.4.1.build.83</version><scope>provided</scope></dependency>
+    <dependency><groupId>io.papermc.paper</groupId><artifactId>paper-api</artifactId><version>[26.4.1.build,)</version><scope>provided</scope></dependency>
     <dependency><groupId>net.luckperms</groupId><artifactId>api</artifactId><version>5.4</version><scope>provided</scope></dependency>
   </dependencies>
   <build><plugins>
